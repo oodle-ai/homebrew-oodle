@@ -5,21 +5,21 @@
 class Oodle < Formula
   desc "CLI for the Oodle observability platform"
   homepage "https://github.com/oodle-ai/oodle-cli"
-  version "0.21.1"
+  version "0.22.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/oodle-ai/oodle-cli/releases/download/v0.21.1/oodle-cli_0.21.1_darwin_amd64.tar.gz"
-      sha256 "a2865557e0bc3b7c3b22f4e169461060a864ff313828433f79383e550cb08921"
+      url "https://github.com/oodle-ai/oodle-cli/releases/download/v0.22.0/oodle-cli_0.22.0_darwin_amd64.tar.gz"
+      sha256 "878207d67967aaf883a708bf2c4d3577ce8773ff97971b03f642776aa72e7403"
 
       def install
         bin.install "oodle"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/oodle-ai/oodle-cli/releases/download/v0.21.1/oodle-cli_0.21.1_darwin_arm64.tar.gz"
-      sha256 "b96420f82947bfc653ec1c483131a4811b46354e7f32d6a905386a55504c0955"
+      url "https://github.com/oodle-ai/oodle-cli/releases/download/v0.22.0/oodle-cli_0.22.0_darwin_arm64.tar.gz"
+      sha256 "d4eb1dba7c67e7aa0a5f1881ee4c2f520fae4bac430bf5e6a20386a6e81f714b"
 
       def install
         bin.install "oodle"
@@ -29,15 +29,15 @@ class Oodle < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/oodle-ai/oodle-cli/releases/download/v0.21.1/oodle-cli_0.21.1_linux_amd64.tar.gz"
-      sha256 "aaa3139d8dfec000ed06e2b275bdbff7f89f8edcb2b7b48a1b9ed4db2d75387c"
+      url "https://github.com/oodle-ai/oodle-cli/releases/download/v0.22.0/oodle-cli_0.22.0_linux_amd64.tar.gz"
+      sha256 "73ada779df4c04211446cef270e23e3eff373cb89c20b08f7043fe54af675db2"
       def install
         bin.install "oodle"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/oodle-ai/oodle-cli/releases/download/v0.21.1/oodle-cli_0.21.1_linux_arm64.tar.gz"
-      sha256 "8d4213e46cd308b25948e603b984f65a3f3c7536e6c5eccfdf1622388ed1a903"
+      url "https://github.com/oodle-ai/oodle-cli/releases/download/v0.22.0/oodle-cli_0.22.0_linux_arm64.tar.gz"
+      sha256 "3862e3d76d0515284d908848c1be7b35af4ef4b8ae245aed87a611e31df2692e"
       def install
         bin.install "oodle"
       end
